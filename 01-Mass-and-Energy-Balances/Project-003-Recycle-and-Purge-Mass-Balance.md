@@ -9,6 +9,7 @@ A -> B
 
 The reaction has a 1:1 molar stoichiometric ratio.
 
+
 ## 3. Given Data
 
 - Fresh feed: 100 kmol/h
